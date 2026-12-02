@@ -2,22 +2,22 @@
   "app": "oneday-mac",
   "name": "One Day",
   "version": "0.1.0",
-  "build": "39",
-  "date": "2026-11-16T20:16:23Z",
+  "build": "41",
+  "date": "2026-12-02T02:55:57Z",
   "platform": "macos",
   "minOS": "26.0",
   "notarized": true,
   "download": {
-    "url": "https://github.com/justaicode/justaicode-releases/releases/download/oneday-mac-v0.1.0-39/OneDay-0.1.0-macOS.zip",
+    "url": "https://github.com/justaicode/justaicode-releases/releases/download/oneday-mac-v0.1.0-41/OneDay-0.1.0-macOS.zip",
     "kind": "zip",
-    "size": 1849552,
-    "sha256": "087802bd212214d69df6901ec3addfdcd58a1e62aaa1d026dbf473b095d92613"
+    "size": 1914273,
+    "sha256": "e8afcd2ae39a4c488ebc577df5591391f8aa244bbd2c41cff15bb9afd2544cf0"
   },
-  "notes": "https://github.com/justaicode/justaicode-releases/releases/tag/oneday-mac-v0.1.0-39",
+  "notes": "https://github.com/justaicode/justaicode-releases/releases/tag/oneday-mac-v0.1.0-41",
   "dmg": {
-    "url": "https://github.com/justaicode/justaicode-releases/releases/download/oneday-mac-v0.1.0-39/OneDay-0.1.0-macOS.dmg",
+    "url": "https://github.com/justaicode/justaicode-releases/releases/download/oneday-mac-v0.1.0-41/OneDay-0.1.0-macOS.dmg",
     "kind": "dmg",
-    "size": 3089688,
-    "sha256": "2953351500aefd115b248f53dc740a9ec9a763dd8f10338f675c4966d78dc7e6"
+    "size": 3158177,
+    "sha256": "a5e7ea1256d121c08e17bddf9043442b2c6ce45b6f5d3c37e587e582bc0331ae"
   }
 }
