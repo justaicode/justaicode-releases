@@ -5,16 +5,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>Mailday for Mac</title>
     <link>https://justaicode.app/download/mailday</link>
     <item>
-      <title>Mailday 0.2.152 · build 208</title>
-      <pubDate>Wed, 02 Dec 2026 05:49:45 +0000</pubDate>
-      <description>On unfolded iPhone Duo, Calendar keeps the date visible in a compact header with a view dropdown, calendar filters, and quick access to Mail and New event.</description>
-      <sparkle:version>208</sparkle:version>
-      <sparkle:shortVersionString>0.2.152</sparkle:shortVersionString>
+      <title>Mailday 0.2.155 · build 211</title>
+      <pubDate>Wed, 02 Dec 2026 11:49:11 +0000</pubDate>
+      <description>Fix the unfolded iPhone Duo inbox layout and reconcile saved Gmail mail.</description>
+      <sparkle:version>211</sparkle:version>
+      <sparkle:shortVersionString>0.2.155</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/justaicode/justaicode-releases/releases/download/mailday-mac-v0.2.152-208/Mailday-0.2.152-208.zip" length="12736712" type="application/octet-stream" sparkle:edSignature="n17T7P4mBu1uZE353rxYwlQcBALZCCgfKlLEd5JV6lrxsHNJ8tpYI6w4+4CDpvkZvjDjEHK42/vRZ+jkAUg2BQ=="></enclosure>
+      <enclosure url="https://github.com/justaicode/justaicode-releases/releases/download/mailday-mac-v0.2.155-211/Mailday-0.2.155-211.zip" length="12724683" type="application/octet-stream" sparkle:edSignature="pppnk0/Eg3MkPFgisHNgoGHoyBIctZCH8+2YSNyS9Al3tLVcFGDtxl2EGhv5/EAOgeS3zo3KFq/svaUIdz48CQ=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: FHIqDjG4z6O4GW/3D8RgWv8cjSlqPZoBSA0uzJCuYK/5hRrh8A6SXdR2UdUYQu43PmgccQxLUkt0w/mG02O7BA==
-length: 1323
+edSignature: 6ClFdBOffModqQ4+71Czeva/kWXZLx75V68+YTUoUF71U7IotbtyTIs9RPBgqCi2yl1ifQcODCvvC9eVSUAADg==
+length: 1240
 -->
