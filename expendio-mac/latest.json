@@ -2,22 +2,22 @@
   "app": "expendio-mac",
   "name": "Expendio",
   "version": "0.3.0",
-  "build": "111",
-  "date": "2026-12-05T03:43:30Z",
+  "build": "114",
+  "date": "2026-12-05T08:27:19Z",
   "platform": "macos",
   "minOS": "26.0",
   "notarized": true,
   "download": {
-    "url": "https://github.com/justaicode/justaicode-releases/releases/download/expendio-mac-v0.3.0-111/Expendio-0.3.0-macOS.zip",
+    "url": "https://github.com/justaicode/justaicode-releases/releases/download/expendio-mac-v0.3.0-114/Expendio-0.3.0-macOS.zip",
     "kind": "zip",
-    "size": 8694117,
-    "sha256": "50fe392fb589cc454353e70e3175df4efc6a17cb60174302957c7ac36dbadfca"
+    "size": 8694610,
+    "sha256": "9fd7a06d440fa0a8da048e132ec5007a1ad483fdb85adf8da0398e2f28b3c253"
   },
-  "notes": "https://github.com/justaicode/justaicode-releases/releases/tag/expendio-mac-v0.3.0-111",
+  "notes": "https://github.com/justaicode/justaicode-releases/releases/tag/expendio-mac-v0.3.0-114",
   "dmg": {
-    "url": "https://github.com/justaicode/justaicode-releases/releases/download/expendio-mac-v0.3.0-111/Expendio-0.3.0-macOS.dmg",
+    "url": "https://github.com/justaicode/justaicode-releases/releases/download/expendio-mac-v0.3.0-114/Expendio-0.3.0-macOS.dmg",
     "kind": "dmg",
-    "size": 10389626,
-    "sha256": "134f7d33cac841f358fae9933f8452ec1b08cab14710148932e17d9b3740eef0"
+    "size": 10390603,
+    "sha256": "6672384951a3691d60fe2cfe2c06e620af0bf0d9ec0fe74bad475cf85645801c"
   }
 }
