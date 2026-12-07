@@ -1,23 +1,23 @@
 {
   "app": "ekybe-mac",
   "name": "Ekybe",
-  "version": "1.0.627",
-  "build": "1.0.627",
-  "date": "2026-12-05T08:27:25Z",
+  "version": "1.0.633",
+  "build": "1.0.633",
+  "date": "2026-12-07T13:05:51Z",
   "platform": "macos",
   "minOS": "10.13",
   "notarized": true,
   "download": {
-    "url": "https://github.com/justaicode/justaicode-releases/releases/download/ekybe-mac-v1.0.627/Ekybe-1.0.627-macOS.zip",
+    "url": "https://github.com/justaicode/justaicode-releases/releases/download/ekybe-mac-v1.0.633/Ekybe-1.0.633-macOS.zip",
     "kind": "zip",
-    "size": 5091192,
-    "sha256": "2b51f434345f89fb771c816a30c48d56d4d9d32cbb7411da7bd652e94178fdd9"
+    "size": 5091744,
+    "sha256": "9070fb1d44278f3de2c3fba45770139a0ba0f8c8527c39476c1cb6255ee6f7b9"
   },
-  "notes": "https://github.com/justaicode/justaicode-releases/releases/tag/ekybe-mac-v1.0.627",
+  "notes": "https://github.com/justaicode/justaicode-releases/releases/tag/ekybe-mac-v1.0.633",
   "dmg": {
-    "url": "https://github.com/justaicode/justaicode-releases/releases/download/ekybe-mac-v1.0.627/Ekybe-1.0.627-macOS.dmg",
+    "url": "https://github.com/justaicode/justaicode-releases/releases/download/ekybe-mac-v1.0.633/Ekybe-1.0.633-macOS.dmg",
     "kind": "dmg",
-    "size": 6479773,
-    "sha256": "4d9b5684c08468fac182b322edbbd4401352543329f33b709f4fa610057f2075"
+    "size": 6480489,
+    "sha256": "c08a1dcbec3f2e94840589e217993a10f99a4ba4cf781773e9faa31adc7966d7"
   }
 }
