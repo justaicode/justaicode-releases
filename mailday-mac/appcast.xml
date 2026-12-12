@@ -5,16 +5,17 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>Mailday for Mac</title>
     <link>https://justaicode.app/download/mailday</link>
     <item>
-      <title>Mailday 0.2.155 · build 211</title>
-      <pubDate>Wed, 02 Dec 2026 11:49:11 +0000</pubDate>
-      <description>Fix the unfolded iPhone Duo inbox layout and reconcile saved Gmail mail.</description>
-      <sparkle:version>211</sparkle:version>
-      <sparkle:shortVersionString>0.2.155</sparkle:shortVersionString>
+      <title>Mailday 0.2.158 · build 214</title>
+      <pubDate>Sat, 12 Dec 2026 05:39:51 +0000</pubDate>
+      <description>On unfolded iPhone Duo, the account menu matches the folded one, with account icons and unread counts.
+</description>
+      <sparkle:version>214</sparkle:version>
+      <sparkle:shortVersionString>0.2.158</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/justaicode/justaicode-releases/releases/download/mailday-mac-v0.2.155-211/Mailday-0.2.155-211.zip" length="12724683" type="application/octet-stream" sparkle:edSignature="pppnk0/Eg3MkPFgisHNgoGHoyBIctZCH8+2YSNyS9Al3tLVcFGDtxl2EGhv5/EAOgeS3zo3KFq/svaUIdz48CQ=="></enclosure>
+      <enclosure url="https://github.com/justaicode/justaicode-releases/releases/download/mailday-mac-v0.2.158-214/Mailday-0.2.158-214-mac.zip" length="12788911" type="application/octet-stream" sparkle:edSignature="RuCcJ+q3CD8c5SEAmMp3PoDtum7OFrgLgzP8Wb+LEhNvPr63tKgw6N34EhyQ1HVCDbhN6374N3NWaUijc5ryDQ=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 6ClFdBOffModqQ4+71Czeva/kWXZLx75V68+YTUoUF71U7IotbtyTIs9RPBgqCi2yl1ifQcODCvvC9eVSUAADg==
-length: 1240
+edSignature: 9LH8NaBucgYWhhFnDQWz/upkvsSPQRqkI5hLCQUuLwTvmIqG1ja42bRYkuNrwdGrKQ4Vwr8ywC8WPTnN4hCfDA==
+length: 1275
 -->
