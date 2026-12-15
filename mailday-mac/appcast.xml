@@ -5,17 +5,17 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>Mailday for Mac</title>
     <link>https://justaicode.app/download/mailday</link>
     <item>
-      <title>Mailday 0.2.161 · build 217</title>
-      <pubDate>Tue, 15 Dec 2026 05:42:00 +0000</pubDate>
-      <description>Tables in emails keep their words whole: narrow columns no longer split labels into single letters, on iPhone, iPad and Mac.
+      <title>Mailday 0.2.162 · build 218</title>
+      <pubDate>Tue, 15 Dec 2026 11:34:15 +0000</pubDate>
+      <description>On iPhone, Calendar's Week view shows its dates once, lined up with the columns, and short events show their names.
 </description>
-      <sparkle:version>217</sparkle:version>
-      <sparkle:shortVersionString>0.2.161</sparkle:shortVersionString>
+      <sparkle:version>218</sparkle:version>
+      <sparkle:shortVersionString>0.2.162</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/justaicode/justaicode-releases/releases/download/mailday-mac-v0.2.161-217/Mailday-0.2.161-217-mac.zip" length="12797794" type="application/octet-stream" sparkle:edSignature="NXSJEawqcv0e/gnC2s/Q00GaqFAY1XvE/3PTpEJ6usGz78z3O+wMaHzHX4/+uCKZusNB6q1FK9rfw/Vkp7GYDA=="></enclosure>
+      <enclosure url="https://github.com/justaicode/justaicode-releases/releases/download/mailday-mac-v0.2.162-218/Mailday-0.2.162-218-mac.zip" length="12799447" type="application/octet-stream" sparkle:edSignature="yqjcjW6M4BgxLohs7teF9KrkCglnfCBxBzEiaiBNGlOK+VHaxgBnKRFmjAKlnj8cXrCbA+XUt0I6mu34YQSnCw=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 64LlybHDVJ+1+0e3QueN/pmUomUWnL3ifUfbckXFEngxqQ1hi02phBC7PUxC7eWiUiszRAy5gMqnBTwWYTS/DA==
-length: 1297
+edSignature: hMfYvXFo2GcuZ61f8weliNXCGsp+Rw7HQCI9KjJKr6dvGHx9YCdu0n9Z+5Z+02/H7GsVF/qJ/selAmIPK+DzAA==
+length: 1288
 -->
