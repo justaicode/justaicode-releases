@@ -2,22 +2,22 @@
   "app": "agentdeck-mac",
   "name": "Agentrix",
   "version": "1.10.0",
-  "build": "564",
-  "date": "2026-12-14T08:30:17Z",
+  "build": "566",
+  "date": "2026-12-15T08:26:00Z",
   "platform": "macos",
   "minOS": "13.0",
   "notarized": true,
   "download": {
-    "url": "https://github.com/justaicode/justaicode-releases/releases/download/agentdeck-mac-v1.10.0-564/Agentrix-1.10.0-macOS.zip",
+    "url": "https://github.com/justaicode/justaicode-releases/releases/download/agentdeck-mac-v1.10.0-566/Agentrix-1.10.0-macOS.zip",
     "kind": "zip",
-    "size": 130438756,
-    "sha256": "f8eb19bda0753bca5e6578419b6a38918b658ec5b8a17236595260e11d96dad3"
+    "size": 130439226,
+    "sha256": "ba2c0333f46667553bac55648fda2f8f3880432d25204f92d536a00d54590191"
   },
-  "notes": "https://github.com/justaicode/justaicode-releases/releases/tag/agentdeck-mac-v1.10.0-564",
+  "notes": "https://github.com/justaicode/justaicode-releases/releases/tag/agentdeck-mac-v1.10.0-566",
   "dmg": {
-    "url": "https://github.com/justaicode/justaicode-releases/releases/download/agentdeck-mac-v1.10.0-564/Agentrix-1.10.0-macOS.dmg",
+    "url": "https://github.com/justaicode/justaicode-releases/releases/download/agentdeck-mac-v1.10.0-566/Agentrix-1.10.0-macOS.dmg",
     "kind": "dmg",
-    "size": 143324653,
-    "sha256": "c8f81556627b481d9546cd4a8296ef43ede1a0f03368be1e58ea10d0619f5044"
+    "size": 143325169,
+    "sha256": "0e7c8c963b09493a25cabcf96b5edce99e601c7f2a94b99b0ed45947ca6bf4ee"
   }
 }
