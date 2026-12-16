@@ -1,17 +1,17 @@
 {
   "app": "mailday-mac",
   "name": "Mailday",
-  "version": "0.2.162",
-  "build": "218",
-  "date": "2026-12-15T11:34:14.008156+00:00",
+  "version": "0.2.163",
+  "build": "219",
+  "date": "2026-12-16T05:30:01.613354+00:00",
   "platform": "macos",
   "minOS": "14.0",
   "notarized": true,
   "download": {
-    "url": "https://github.com/justaicode/justaicode-releases/releases/download/mailday-mac-v0.2.162-218/Mailday-0.2.162-218-mac.zip",
+    "url": "https://github.com/justaicode/justaicode-releases/releases/download/mailday-mac-v0.2.163-219/Mailday-0.2.163-219-mac.zip",
     "kind": "zip",
-    "size": 12799447,
-    "sha256": "1f1f20552f82bd562ed50087ca9bba9dd588de0d2bd9446b673f5ef4fb7b26c8"
+    "size": 12799214,
+    "sha256": "668cc0172cdd029277e38cd975577b1e1088448ffdfdd425df476ca91f2b96ba"
   },
-  "notes": "https://github.com/justaicode/justaicode-releases/releases/tag/mailday-mac-v0.2.162-218"
+  "notes": "https://github.com/justaicode/justaicode-releases/releases/tag/mailday-mac-v0.2.163-219"
 }
