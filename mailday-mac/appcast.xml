@@ -5,17 +5,17 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>Mailday for Mac</title>
     <link>https://justaicode.app/download/mailday</link>
     <item>
-      <title>Mailday 0.2.165 · build 221</title>
-      <pubDate>Mon, 28 Dec 2026 08:45:13 +0000</pubDate>
-      <description>The app icon badge now shows the same number as the account menu: mail collected by your Smart Mailboxes is no longer counted, unless you pin it.
+      <title>Mailday 0.2.166 · build 222</title>
+      <pubDate>Mon, 28 Dec 2026 10:58:38 +0000</pubDate>
+      <description>The refresh button now checks the mailbox you are looking at right away, even while another account is refreshing. Its icon spins from the moment you press it, and it no longer says that a refresh is already running.
 </description>
-      <sparkle:version>221</sparkle:version>
-      <sparkle:shortVersionString>0.2.165</sparkle:shortVersionString>
+      <sparkle:version>222</sparkle:version>
+      <sparkle:shortVersionString>0.2.166</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/justaicode/justaicode-releases/releases/download/mailday-mac-v0.2.165-221/Mailday-0.2.165-221-mac.zip" length="12800677" type="application/octet-stream" sparkle:edSignature="77JNZ9u0xgO6xAGBr180zCdC/4LXT5qJKxHFM4QV1P7/bc9FP36JiL4+HEn1Ys0bUWcK4jtVn2X1gsnqeM8xBw=="></enclosure>
+      <enclosure url="https://github.com/justaicode/justaicode-releases/releases/download/mailday-mac-v0.2.166-222/Mailday-0.2.166-222-mac.zip" length="12806228" type="application/octet-stream" sparkle:edSignature="wqMD8BcNxd/ikdhmJyzwMNWpgmAyP7iPtz7POcDr+dkVFOTIYYcGOQ0Sz8HvhCHC4TVG5tSRCJ2CGwGw/LuZAg=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: aIS4hrYCPsrEkaD71MP2OvfdVdlsSTbG+PHv51WURXXJMs6X25Sy2OIEYaE7H9ticBKC6Nc7dkb71S97aAjqCw==
-length: 1318
+edSignature: GEcEc7KQ1o9l7rB73umVCabf+Lid7fUzrLqKNCUroqZEX5CfXyOZ0CTvxUd5SbVsC+AKIq6Is/Kg/r29+SZsCg==
+length: 1389
 -->
