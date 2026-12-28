@@ -5,17 +5,17 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>Mailday for Mac</title>
     <link>https://justaicode.app/download/mailday</link>
     <item>
-      <title>Mailday 0.2.164 · build 220</title>
-      <pubDate>Fri, 18 Dec 2026 08:17:26 +0000</pubDate>
-      <description>On an unfolded iPhone Duo held upright, the header moves up beside the clock, giving your mail and calendar more room. The account name is larger, with its icon and unread count.
+      <title>Mailday 0.2.165 · build 221</title>
+      <pubDate>Mon, 28 Dec 2026 08:45:13 +0000</pubDate>
+      <description>The app icon badge now shows the same number as the account menu: mail collected by your Smart Mailboxes is no longer counted, unless you pin it.
 </description>
-      <sparkle:version>220</sparkle:version>
-      <sparkle:shortVersionString>0.2.164</sparkle:shortVersionString>
+      <sparkle:version>221</sparkle:version>
+      <sparkle:shortVersionString>0.2.165</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/justaicode/justaicode-releases/releases/download/mailday-mac-v0.2.164-220/Mailday-0.2.164-220-mac.zip" length="12799087" type="application/octet-stream" sparkle:edSignature="MU9sx+Aj9RyxK4PsRJPSx25L3FQlULa1Sr9VKHQ9jA0ycfyK+xGszhduJ+Xj1yBYUtH0BBG9Om8oqzNnZtGCCw=="></enclosure>
+      <enclosure url="https://github.com/justaicode/justaicode-releases/releases/download/mailday-mac-v0.2.165-221/Mailday-0.2.165-221-mac.zip" length="12800677" type="application/octet-stream" sparkle:edSignature="77JNZ9u0xgO6xAGBr180zCdC/4LXT5qJKxHFM4QV1P7/bc9FP36JiL4+HEn1Ys0bUWcK4jtVn2X1gsnqeM8xBw=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: g4BmxpN7Y0hyvtXjV12DUFn3ndzvLQGkZXnfKSKwFZjPzTasB0Usk/MRXe3SNyeF5wNfqVjKOx4OODgjeqhFAA==
-length: 1351
+edSignature: aIS4hrYCPsrEkaD71MP2OvfdVdlsSTbG+PHv51WURXXJMs6X25Sy2OIEYaE7H9ticBKC6Nc7dkb71S97aAjqCw==
+length: 1318
 -->
