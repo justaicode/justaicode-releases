@@ -5,17 +5,17 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>Mailday for Mac</title>
     <link>https://justaicode.app/download/mailday</link>
     <item>
-      <title>Mailday 0.2.166 · build 222</title>
-      <pubDate>Mon, 28 Dec 2026 10:58:38 +0000</pubDate>
-      <description>The refresh button now checks the mailbox you are looking at right away, even while another account is refreshing. Its icon spins from the moment you press it, and it no longer says that a refresh is already running.
+      <title>Mailday 0.2.167 · build 223</title>
+      <pubDate>Tue, 29 Dec 2026 20:03:55 +0000</pubDate>
+      <description>Fixed the missing navigation on an unfolded iPhone Duo held upright: the menu, account picker, refresh and calendar buttons are back beside the clock. Searching with an email open no longer hides the search field behind the email.
 </description>
-      <sparkle:version>222</sparkle:version>
-      <sparkle:shortVersionString>0.2.166</sparkle:shortVersionString>
+      <sparkle:version>223</sparkle:version>
+      <sparkle:shortVersionString>0.2.167</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/justaicode/justaicode-releases/releases/download/mailday-mac-v0.2.166-222/Mailday-0.2.166-222-mac.zip" length="12806228" type="application/octet-stream" sparkle:edSignature="wqMD8BcNxd/ikdhmJyzwMNWpgmAyP7iPtz7POcDr+dkVFOTIYYcGOQ0Sz8HvhCHC4TVG5tSRCJ2CGwGw/LuZAg=="></enclosure>
+      <enclosure url="https://github.com/justaicode/justaicode-releases/releases/download/mailday-mac-v0.2.167-223/Mailday-0.2.167-223-mac.zip" length="12806435" type="application/octet-stream" sparkle:edSignature="rDMzgZ3z2Sa1mKX8tYo3YM2a+jpia9LFUHPw5ozGfBbbDkabfMgM5qqhYyWJbHKD5vRDmX5n9Q1FRC4+0dnUAg=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: GEcEc7KQ1o9l7rB73umVCabf+Lid7fUzrLqKNCUroqZEX5CfXyOZ0CTvxUd5SbVsC+AKIq6Is/Kg/r29+SZsCg==
-length: 1389
+edSignature: /qZEIY7Oy8T8xQwk6C3JalB4yc2jeK9bT8c/QHaS9niKJIgh/jjbNW+Ag85ZirNARKr5W0Xk5nR2xNKlqBhwAA==
+length: 1403
 -->
