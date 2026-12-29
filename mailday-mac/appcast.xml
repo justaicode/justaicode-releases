@@ -5,17 +5,17 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>Mailday for Mac</title>
     <link>https://justaicode.app/download/mailday</link>
     <item>
-      <title>Mailday 0.2.167 · build 223</title>
-      <pubDate>Tue, 29 Dec 2026 20:03:55 +0000</pubDate>
-      <description>Fixed the missing navigation on an unfolded iPhone Duo held upright: the menu, account picker, refresh and calendar buttons are back beside the clock. Searching with an email open no longer hides the search field behind the email.
+      <title>Mailday 0.2.168 · build 224</title>
+      <pubDate>Tue, 29 Dec 2026 20:24:45 +0000</pubDate>
+      <description>On an unfolded iPhone Duo held upright, the sidebar now slides over the mail list and closes after you pick, so the open email keeps its full width.
 </description>
-      <sparkle:version>223</sparkle:version>
-      <sparkle:shortVersionString>0.2.167</sparkle:shortVersionString>
+      <sparkle:version>224</sparkle:version>
+      <sparkle:shortVersionString>0.2.168</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/justaicode/justaicode-releases/releases/download/mailday-mac-v0.2.167-223/Mailday-0.2.167-223-mac.zip" length="12806435" type="application/octet-stream" sparkle:edSignature="rDMzgZ3z2Sa1mKX8tYo3YM2a+jpia9LFUHPw5ozGfBbbDkabfMgM5qqhYyWJbHKD5vRDmX5n9Q1FRC4+0dnUAg=="></enclosure>
+      <enclosure url="https://github.com/justaicode/justaicode-releases/releases/download/mailday-mac-v0.2.168-224/Mailday-0.2.168-224-mac.zip" length="12807713" type="application/octet-stream" sparkle:edSignature="ym5k3Ux/CHiTBUB5qpBhxvYmweEvAV1AQv7FPdH3y4ISkkRN2jvl13+dCpJk2yYG09srQwfTe9r1oJOJ3LlmBQ=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: /qZEIY7Oy8T8xQwk6C3JalB4yc2jeK9bT8c/QHaS9niKJIgh/jjbNW+Ag85ZirNARKr5W0Xk5nR2xNKlqBhwAA==
-length: 1403
+edSignature: bSWiBxQEQ30FMSKKL1kkXzXpGas6y6bsmZ3+f5qvvBPlfSaCwNF8FGcW8BeqwH88vxkCLtgK62QvaNldvvpABg==
+length: 1321
 -->
